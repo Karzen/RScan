@@ -1,0 +1,6 @@
+/target
+*.data
+*.rsc
+.idea
+
+rscrape_ignore.txt
